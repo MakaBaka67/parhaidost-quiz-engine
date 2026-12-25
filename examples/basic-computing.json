@@ -1,0 +1,87 @@
+{
+ "id": "demo",
+ "title": "Basic computing",
+ "lessons": [
+  {
+   "id": "l1",
+   "title": "Lesson 1: Computer basics",
+   "notes": "• CPU runs instructions; RAM holds data while the computer is on.\n• Storage (SSD, hard disk) keeps data after power is off.",
+   "questions": [
+    {
+     "id": "demo-l1-q1",
+     "text": "Which part runs a program's instructions?",
+     "options": [
+      "CPU",
+      "RAM",
+      "SSD",
+      "Monitor"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "demo-l1-q2",
+     "text": "Which memory loses its data when power goes off?",
+     "options": [
+      "USB flash drive",
+      "RAM",
+      "SSD",
+      "Hard disk"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "demo-l1-q3",
+     "text": "1 kilobyte is usually counted as how many bytes?",
+     "options": [
+      "100",
+      "1024",
+      "1000000",
+      "8"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Lesson 2: The internet",
+   "notes": "• A URL points to a resource; HTTPS encrypts traffic between browser and server.\n• DNS turns a name like example.com into an IP address.",
+   "questions": [
+    {
+     "id": "demo-l2-q1",
+     "text": "What turns a domain name into an IP address?",
+     "options": [
+      "CSS",
+      "DNS",
+      "FTP",
+      "HTML"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "demo-l2-q2",
+     "text": "What does the \"S\" in HTTPS stand for?",
+     "options": [
+      "Secure",
+      "Server",
+      "Simple",
+      "Static"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "demo-l2-q3",
+     "text": "Which port does HTTPS use by default?",
+     "options": [
+      "443",
+      "8080",
+      "21",
+      "80"
+     ],
+     "answer": 0,
+     "doubt": true
+    }
+   ]
+  }
+ ]
+}

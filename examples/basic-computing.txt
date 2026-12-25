@@ -1,0 +1,12 @@
+#1|Computer basics
+- CPU runs instructions; RAM holds data while the computer is on.
+- Storage (SSD, hard disk) keeps data after power is off.
+Q: Which part runs a program's instructions?|CPU|RAM|SSD|Monitor
+Q: Which memory loses its data when power goes off?|RAM|SSD|Hard disk|USB flash drive
+Q: 1 kilobyte is usually counted as how many bytes?|1024|1000000|8|100
+#2|The internet
+- A URL points to a resource; HTTPS encrypts traffic between browser and server.
+- DNS turns a name like example.com into an IP address.
+Q: What turns a domain name into an IP address?|DNS|HTML|CSS|FTP
+Q: What does the "S" in HTTPS stand for?|Secure|Server|Simple|Static
+Q! Which port does HTTPS use by default?|443|80|21|8080

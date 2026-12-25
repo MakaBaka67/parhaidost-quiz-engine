@@ -1,0 +1,17 @@
+{
+  "name": "parhaidost-quiz-engine",
+  "version": "0.1.0",
+  "description": "Plain-text MCQ format, a validating builder, and a React Native quiz screen with timed mock tests and a weak-topics report. The engine behind the ParhaiDost exam-prep app.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": { "quiz-build": "bin/build.mjs" },
+  "files": ["src", "bin", "FORMAT.md"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build:example": "node bin/build.mjs examples/basic-computing.txt examples/basic-computing.json --id demo --title \"Basic computing\""
+  },
+  "peerDependencies": { "react": ">=18", "react-native": ">=0.72" },
+  "peerDependenciesMeta": { "react": { "optional": true }, "react-native": { "optional": true } },
+  "keywords": ["quiz", "mcq", "exam", "react-native", "expo", "education"]
+}
